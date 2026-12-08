@@ -22,6 +22,10 @@ See [packages/mcp](packages/mcp#readme) for Claude Desktop, Cursor, VS Code and 
 
 > By default diagram source is sent to the public [kroki.io](https://kroki.io) service for rendering. Set `KROKI_URL` to a self-hosted Kroki to keep it private.
 
+## Agent skill
+
+[`skills/archform-diagrams`](skills/archform-diagrams/SKILL.md) tells an agent when and how to use the server. For Claude Code, copy that folder into `~/.claude/skills/`.
+
 ## Development
 
 Requires Node.js 22+ and pnpm (`corepack enable`).
